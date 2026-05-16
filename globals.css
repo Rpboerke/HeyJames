@@ -1,0 +1,24 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #F4F6F5;
+  color: #1E3040;
+  font-family: 'Nunito', 'DM Sans', system-ui, sans-serif;
+}
+
+a {
+  color: #4AADA9;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
