@@ -27,7 +27,7 @@ Je ziet dan:
 ```
 ✓ Ready in 1234ms
 
-  ▲ Next.js 14.0.0
+  ▲ Next.js 16.5.3
   - Local:        http://localhost:3000
 ```
 
